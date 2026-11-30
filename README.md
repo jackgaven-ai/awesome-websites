@@ -486,6 +486,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://www.remove.bg](https://www.remove.bg/) : Remove.bg removes backgrounds from photos. Automatically, in only 5 seconds and for free. Try it!
 * [https://rxresu.me](https://rxresu.me/) : Make your own reactive resume! 
 * [https://respresso.io/](https://respresso.io/) : Let your whole team edit resource files (localizations, images, colors, etc.) with Respresso's online editor to get them in a platform-specific format, automatically delivered to your source code 👨‍💻
+* [restockcheck.com](https://restockcheck.com/) : Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships. Free, no signup required.
 * [https://www.restorephotos.io](https://www.restorephotos.io/) : Have old and blurry face photos? Let AI restore them so those memories can live on.
 * [https://www.roomgpt.io](https://www.roomgpt.io/) : Your personal AI interior designer. Transform any room with just one photo.
 * [https://www.rentvsbuyindia.com](https://www.rentvsbuyindia.com) : Rent vs Buy Calculator for India that helps users make informed housing decisions by comparing the long-term financial costs and benefits of renting versus buying a home based on customizable parameters like loan rates, maintenance costs, and property appreciation.
